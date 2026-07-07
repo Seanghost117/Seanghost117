@@ -5,10 +5,3 @@
 </div>
 
 ---
-
-<div>
-  <p width="100%" align="center">
-    <img width="45%" src="https://github-readme-streak-stats.herokuapp.com/?user=madushadhanushka&theme=tokyonight">
-  </p>
-</div>
-
